@@ -1,93 +1,67 @@
-# central-baptist-church-website
-Official website for Central Baptist Church, Oyarifa, Accra.
-Official website for Central Baptist Church, Oyarifa, Accra. A Bible-believing Baptist church committed to the authority of Scripture, Christ-centered worship, discipleship, evangelism, and the doctrines of the 1689 Second London Baptist Confession of Faith.
 # Central Baptist Church Website
 
 Official website for Central Baptist Church, Oyarifa, Accra, Ghana.
 
-## Mission
+## About the church
 
-To lead people to become fully devoted and committed followers of Jesus Christ.
+Central Baptist Church is a Bible-believing Baptist church committed to the authority of Scripture, Christ-centered worship, discipleship, evangelism, and the doctrines of the 1689 Second London Baptist Confession of Faith.
 
-## Vision
+**Mission:** To lead people to become fully devoted and committed followers of Jesus Christ.
 
-To be a church that trains and equips its members for effective Christian ministry while bringing as many people as possible into a saving relationship with Jesus Christ.
+**Vision:** To be a church that trains and equips its members for effective Christian ministry while bringing as many people as possible into a saving relationship with Jesus Christ.
 
-## Features
+## Website sections
 
-- Church Information
-- Service Times
-- Leadership Profiles
-- Ministries
-- Sermon Library
-- Events Calendar
-- Contact & Directions
-- Google Maps Integration
-- Full 1689 Second London Baptist Confession of Faith
-- Mobile Responsive Design
-- Future Church App Integration
-- Future Online Giving Integration
+- Welcome and introduction
+- Service times and weekly gatherings
+- Pastor Collins Opoku Kofi
+- Mission, vision, and core values
+- 1689 Second London Baptist Confession of Faith
+- Ministries and church app notice
+- Location, contact details, and Google Maps directions
 
-## Service Times
+## Service times
 
-### Sunday Gospel Service
-9:00 AM – 12:00 PM
+| Gathering | Time |
+| --- | --- |
+| Sunday Gospel Service | Sunday, 9:00 AM–12:00 PM |
+| Children’s Sunday School | Sunday, 2:00 PM–4:00 PM |
+| Bible Study & Prayer Meeting | Wednesday, 6:30 PM–8:30 PM |
+| Evangelism & Visitation | Saturday, 2:00 PM–4:00 PM |
 
-### Sunday Children's Sunday School
-2:00 PM – 4:00 PM
+Times are local to Accra, Ghana.
 
-### Wednesday Bible Study & Prayer Meeting
-6:30 PM – 8:30 PM
+## Location and contact
 
-### Saturday Evangelism & Visitation
-2:00 PM – 4:00 PM
+Central Baptist Church  
+Oyarifa Filling, near the Kuottam Estate  
+Naval Orange Street  
+GPS Address: GM-146-3300  
+Accra, Ghana
 
-## Contact
+- Phone: +233 (0) 249224151
+- Phone: +233 (0) 547115656
+- Email: [centralbaptistchurchoyarifa@gmail.com](mailto:centralbaptistchurchoyarifa@gmail.com)
+- [Google Maps directions](https://maps.app.goo.gl/Nhcfvq4oHWvSFyw58)
 
-Central Baptist Church
+## Run locally
 
-Oyarifa Filling, Near the Kuottam Estate
+Requirements: Node.js 20.9 or later.
 
-Naval Orange Street
+```bash
+npm install
+npm run dev
+```
 
-GPS Address: GM-146-3300
+Open [http://localhost:3000](http://localhost:3000).
 
-Phone:
-+233 (0) 249224151
-+233 (0) 547115656
+Build for production with `npm run build` and run it with `npm start`.
 
-Email:
-centralbaptistchurchoyarifa@gmail.com
-
-Google Maps:
-https://maps.app.goo.gl/Nhcfvq4oHWvSFyw58
-
-## Technology Stack
+## Tech stack
 
 - Next.js 15
+- React 19
 - TypeScript
-- Tailwind CSS
-- PostgreSQL
-- Prisma ORM
-- Vercel Hosting
-- central-baptist-church-website
-│
-├── public
-│   └── images
-│       ├── logo.jpg
-│       ├── pastor-collins.png
-│       └── church-family.jpg
-│
-├── src
-│   ├── app
-│   ├── components
-│   ├── data
-│   ├── lib
-│   └── types
-│
-├── prisma
-│
-├── package.json
-├── next.config.ts
-├── tailwind.config.ts
-└── README.md
+- CSS
+
+The church app is shown as coming soon until official app information and download links are available. Replace the decorative pastor and map illustrations with approved photography/map embeds when those assets are ready.
