@@ -113,11 +113,11 @@ export default function Home() {
       </section>
 
       <section className="theme section">
-        <div className="section-tag">07 / OUR 2027 CHURCH THEME</div>
-        <p className="theme-kicker">CALLED TO SHINE</p>
-        <h2>Created to<br /><em>glorify God.</em></h2>
-        <p className="theme-verse">“Let your light so shine before men, that they may see your good works, and glorify your Father which is in heaven.”</p>
-        <b>MATTHEW 5:16</b>
+        <div className="section-tag">07 / OUR 2026 CHURCH THEME</div>
+        <p className="theme-kicker">CHOSEN AND APPOINTED</p>
+        <h2>To bear<br /><em>lasting fruit.</em></h2>
+        <p className="theme-verse">“Ye have not chosen me, but I have chosen you, and ordained you, that ye should go and bring forth fruit, and that your fruit should remain.”</p>
+        <b>JOHN 15:16</b>
       </section>
 
       <section className="contact section" id="contact">
