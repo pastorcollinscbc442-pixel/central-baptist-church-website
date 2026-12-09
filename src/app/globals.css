@@ -66,3 +66,8 @@
 .admin-loading{color:#758078;font-size:11px;text-align:center}
 .admin-footer{padding:35px 0 0;text-align:center;color:#92998f;font-size:10px}
 @media(max-width:760px){.admin-shell{padding:0 18px 28px}.admin-topbar{height:70px}.admin-brand{font-size:11px}.admin-brand small{font-size:8px}.admin-heading{padding:38px 0 24px}.admin-stats{grid-template-columns:1fr}.admin-columns{grid-template-columns:1fr}.admin-panel{padding:19px}.admin-tabs{overflow:auto}.admin-tabs button{white-space:nowrap;padding:10px 13px}}
+
+
+/* Church logo, real church photography, and accessible mobile navigation */
+.brand-logo{width:46px;height:46px;object-fit:contain;flex-shrink:0;border-radius:50%;background:#fff;padding:2px}.hero-photo{object-fit:cover;object-position:center 38%;opacity:.34;z-index:0}.hero-pattern{z-index:1}.hero-content{z-index:2}.pastor-photo{object-fit:cover;object-position:center 28%;z-index:0}.pastor-art:before,.pastor-art:after{z-index:1;pointer-events:none}.art-caption{z-index:2}.mobile-menu{display:none;position:relative}.mobile-menu summary{list-style:none;cursor:pointer;border:1px solid var(--line);padding:8px 11px;font-size:11px;font-weight:700;color:var(--green)}.mobile-menu summary::-webkit-details-marker{display:none}.mobile-menu summary span{margin-left:7px}.mobile-menu nav{position:absolute;right:0;top:calc(100% + 12px);width:210px;background:var(--paper);border:1px solid var(--line);box-shadow:0 12px 30px #172b251c;padding:9px;display:grid;gap:2px}.mobile-menu nav a{padding:10px 12px;font-size:12px}.mobile-menu nav a:hover{background:#efece3;color:var(--green)}
+@media(max-width:760px){.mobile-menu{display:block}.brand-logo{width:38px;height:38px}}
