@@ -59,7 +59,7 @@ Accra, Ghana
 
 - Phone: +233 547 115 656
 - Phone: +233 249 224 151
-- Email: centralbaptistchurchoyarifa@gmail.com
+- Email: centralbaptistoyarifa@gmail.com
 - Google Maps: https://maps.app.goo.gl/Nhcfvq4oHWvSFyw58
 
 ## Development
