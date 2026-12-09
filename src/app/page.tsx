@@ -1,3 +1,8 @@
+import Image from "next/image";
+import churchLogo from "../../../public/church logo.png";
+import churchFamily from "../../../public/church family.jpg";
+import pastorPhoto from "../../../public/pastor collins.png";
+
 const gatherings = [
   { day: "Sunday", title: "Sunday Worship Service", time: "9:00 AM – 11:30 AM", note: "Join us for worship, prayer, and the preaching of God’s Word." },
   { day: "Sunday", title: "Sunday School", time: "1:30 PM – 4:00 PM", note: "Biblical teaching for children from age 3 and above. Venue: Naval Orange Street, Oyarifa." },
@@ -31,17 +36,19 @@ export default function Home() {
     <>
       <header className="site-header">
         <a className="brand" href="#home" aria-label="Central Baptist Church Oyarifa home">
-          <span className="brand-mark" aria-hidden="true">✝</span>
+          <Image className="brand-logo" src={churchLogo} alt="Central Baptist Church Oyarifa logo" width={48} height={48} priority />
           <span className="brand-name">CENTRAL BAPTIST<small>CHURCH · OYARIFA, ACCRA</small></span>
         </a>
         <nav className="main-nav" aria-label="Main navigation">
           <a href="#welcome">Welcome</a><a href="#about">About us</a><a href="#gather">Gatherings</a><a href="#ministries">Ministries</a><a href="#beliefs">Beliefs</a><a href="#contact">Contact</a>
         </nav>
+        <details className="mobile-menu"><summary aria-label="Open navigation menu">Menu <span aria-hidden="true">☰</span></summary><nav aria-label="Mobile navigation"><a href="#welcome">Welcome</a><a href="#about">About us</a><a href="#gather">Gatherings</a><a href="#ministries">Ministries</a><a href="#beliefs">Beliefs</a><a href="#contact">Contact</a></nav></details>
         <a className="header-visit" href="#gather">Plan your visit <Arrow /></a>
       </header>
 
       <main>
         <section className="hero" id="home">
+          <Image src={churchFamily} alt="The Central Baptist Church family" fill priority sizes="100vw" className="hero-photo" />
           <div className="hero-pattern" aria-hidden="true" />
           <div className="hero-content">
             <p className="eyebrow hero-eyebrow"><span /> A Bible-believing church in Oyarifa, Accra</p>
@@ -66,7 +73,7 @@ export default function Home() {
         </section>
 
         <section className="pastor section-pad" id="about">
-          <div className="pastor-art" aria-label="Pastoral ministry illustration"><div className="pastor-initial">C</div><span className="art-caption">SERVING THE CHURCH<br />AND THE GOSPEL</span></div>
+          <div className="pastor-art" aria-label="Pastoral ministry illustration"><Image src={pastorPhoto} alt="Pastor Collins Opoku Kofi" fill sizes="(max-width: 760px) 100vw, 50vw" className="pastor-photo" /><span className="art-caption">SERVING THE CHURCH<br />AND THE GOSPEL</span></div>
           <div className="pastor-copy"><div className="section-label"><span>03</span> ABOUT OUR CHURCH</div><p className="eyebrow">Our pastor</p><h2>Pastor Collins<br /><em>Opoku Kofi</em></h2><p>Central Baptist Church, Oyarifa is a Bible-believing Baptist congregation in Accra, Ghana. Under the pastoral ministry of Pastor Collins Opoku Kofi, we seek to honour Christ, proclaim the gospel, teach the whole counsel of God, and equip believers for faithful Christian service.</p><a className="text-link" href="#contact">Connect with the church <Arrow /></a></div>
         </section>
 
@@ -102,7 +109,7 @@ export default function Home() {
         </section>
 
         <section className="location section-pad" id="contact">
-          <div className="location-copy"><div className="section-label"><span>10</span> PLAN YOUR VISIT</div><h2>We would love<br /><em>to welcome you.</em></h2><p>Come worship with us at Central Baptist Church, Oyarifa, Accra.</p><div className="address-block"><span className="card-kicker">CHURCH ADDRESS</span><address>Oyarifa Filling, near Kuottam Estate<br />Naval Orange Street, Oyarifa<br />GPS: GM-146-3300<br />Accra, Ghana</address></div><div className="contact-links"><a href="tel:+233547115656">+233 547 115 656</a><a href="tel:+233249224151">+233 249 224 151</a><a href="mailto:centralbaptistchurchoyarifa@gmail.com">centralbaptistchurchoyarifa@gmail.com</a></div><a className="button button-dark" href="https://maps.app.goo.gl/Nhcfvq4oHWvSFyw58" target="_blank" rel="noreferrer">Get directions <Arrow /></a></div>
+          <div className="location-copy"><div className="section-label"><span>10</span> PLAN YOUR VISIT</div><h2>We would love<br /><em>to welcome you.</em></h2><p>Come worship with us at Central Baptist Church, Oyarifa, Accra.</p><div className="address-block"><span className="card-kicker">CHURCH ADDRESS</span><address>Oyarifa Filling, near Kuottam Estate<br />Naval Orange Street, Oyarifa<br />GPS: GM-146-3300<br />Accra, Ghana</address></div><div className="contact-links"><a href="tel:+233547115656">+233 547 115 656</a><a href="tel:+233249224151">+233 249 224 151</a><a href="mailto:centralbaptistoyarifa@gmail.com">centralbaptistchurchoyarifa@gmail.com</a></div><a className="button button-dark" href="https://maps.app.goo.gl/Nhcfvq4oHWvSFyw58" target="_blank" rel="noreferrer">Get directions <Arrow /></a></div>
           <div className="map-card"><iframe title="Map showing Central Baptist Church Oyarifa" src="https://www.google.com/maps?q=GM-146-3300%20Oyarifa%20Accra&output=embed" loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen /><div className="map-caption"><span aria-hidden="true">⌖</span><div><b>Central Baptist Church</b><small>Oyarifa, Accra, Ghana · GM-146-3300</small></div></div></div>
         </section>
       </main>
