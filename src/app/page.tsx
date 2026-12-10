@@ -122,7 +122,7 @@ export default function Home() {
       </section>
 
       <footer className="footer">
-        <div className="footer-main"><a className="brand footer-brand" href="#top"><Image src={churchLogo} alt="" width={48} height={48} /><span><b>CENTRAL BAPTIST CHURCH</b><small>OYARIFA · ACCRA, GHANA</small></span></a><p>Rooted in the Word.<br /><em>Growing in grace.</em></p></div>
+        <div className="footer-main"><a className="brand footer-brand" href="#top"><Image src={churchLogo} alt="" width={48} height={48} /><span><b>CENTRAL BAPTIST CHURCH</b><small>OYARIFA · ACCRA, GHANA</small></span></a><div className="footer-social" aria-label="Follow Central Baptist Church on social media"><small>FOLLOW OUR CHURCH</small><a href="https://youtube.com/@centralbaptistchurchoyarifa" target="_blank" rel="noreferrer" aria-label="Central Baptist Church on YouTube">YouTube <Arrow /></a><a href="https://www.facebook.com/share/1Afg3zztyJ/" target="_blank" rel="noreferrer" aria-label="Central Baptist Church on Facebook">Facebook <Arrow /></a></div><p>Rooted in the Word.<br /><em>Growing in grace.</em></p></div>
         <div className="footer-bottom"><span>© {new Date().getFullYear()} Central Baptist Church, Oyarifa-Accra.</span><a href="#top">Back to top ↑</a></div>
       </footer>
     </main>
