@@ -41,7 +41,7 @@ export default function Home() {
           <a href="#about">About</a><a href="#gatherings">Gatherings</a><a href="#ministries">Ministries</a><a href="#events">Events</a><a href="#gallery">Gallery</a><a href="#sermons">Sermons</a><a href="#beliefs">Our Beliefs</a><a href="#contact">Contact</a>
         </nav>
         <a className="nav-cta" href="#gatherings">Plan a visit <Arrow /></a>
-        <details className="mobile-nav"><summary>Menu ☰</summary><div><a href="#about">About</a><a href="#gatherings">Gatherings</a><a href="#ministries">Ministries</a><a href="#events">Events</a><a href="#sermons">Sermons</a><a href="#beliefs">Our Beliefs</a><a href="#contact">Contact</a></div></details>
+        <details className="mobile-nav"><summary>Menu ☰</summary><div><a href="#about">About</a><a href="#gatherings">Gatherings</a><a href="#ministries">Ministries</a><a href="#events">Events</a><a href="#gallery">Gallery</a><a href="#sermons">Sermons</a><a href="#beliefs">Our Beliefs</a><a href="#contact">Contact</a></div></details>
       </header>
 
       <section className="hero">
