@@ -7,3 +7,16 @@
 
 .footer-social{display:flex;align-items:flex-start;gap:9px;flex-direction:column}.footer-social small{font-size:8px;letter-spacing:1.7px;color:#d1b777;font-weight:700}.footer-social a{font-size:11px;color:#f2f0e9;border-bottom:1px solid #ffffff35;padding-bottom:3px}.footer-social a:hover{color:var(--gold2)}.footer-social .arrow{font-size:13px;margin-left:5px}
 @media(max-width:760px){.footer-social{gap:8px}}
+
+
+.sermons{padding-top:88px;padding-bottom:90px;display:grid;grid-template-columns:1.15fr .85fr;gap:10%;align-items:center;background:var(--navy2);color:white}
+.sermons .section-tag{color:var(--gold2)}
+.sermons h2{font-size:clamp(40px,4.4vw,58px);margin:20px 0;color:white}
+.sermons h2 em{color:var(--gold2)}
+.sermons-copy>p{max-width:500px;color:#d9dfe8;font-size:13px;line-height:1.9;margin:0 0 25px}
+.sermons-note{padding:30px;border:1px solid #ffffff35;border-top:3px solid var(--gold);background:#ffffff08}
+.sermons-mark{font:42px var(--serif);color:var(--gold2)}
+.sermons-note p{font:22px/1.55 var(--serif);color:white;margin:8px 0 15px}
+.sermons-note small{display:block;font-size:9px;letter-spacing:1.7px;color:var(--gold2)}
+.sermons-note>a{display:inline-flex;margin-top:28px;padding-top:10px;border-top:1px solid #ffffff45;font-size:11px;color:white}
+@media(max-width:760px){.sermons{padding-top:72px;padding-bottom:75px;grid-template-columns:1fr;gap:30px}.sermons-note{padding:23px}}
