@@ -38,10 +38,10 @@ export default function Home() {
           <span><b>CENTRAL BAPTIST CHURCH</b><small>OYARIFA · ACCRA, GHANA</small></span>
         </a>
         <nav className="nav" aria-label="Main navigation">
-          <a href="#about">About</a><a href="#gatherings">Gatherings</a><a href="#ministries">Ministries</a><a href="#beliefs">Our Beliefs</a><a href="#contact">Contact</a>
+          <a href="#about">About</a><a href="#gatherings">Gatherings</a><a href="#ministries">Ministries</a><a href="#sermons">Sermons</a><a href="#beliefs">Our Beliefs</a><a href="#contact">Contact</a>
         </nav>
         <a className="nav-cta" href="#gatherings">Plan a visit <Arrow /></a>
-        <details className="mobile-nav"><summary>Menu ☰</summary><div><a href="#about">About</a><a href="#gatherings">Gatherings</a><a href="#ministries">Ministries</a><a href="#beliefs">Our Beliefs</a><a href="#contact">Contact</a></div></details>
+        <details className="mobile-nav"><summary>Menu ☰</summary><div><a href="#about">About</a><a href="#gatherings">Gatherings</a><a href="#ministries">Ministries</a><a href="#sermons">Sermons</a><a href="#beliefs">Our Beliefs</a><a href="#contact">Contact</a></div></details>
       </header>
 
       <section className="hero">
@@ -106,14 +106,30 @@ export default function Home() {
         <div className="ministry-grid">{ministries.map((item, i) => <article key={item[0]}><span>0{i + 1}</span><h3>{item[0]}</h3><p>{item[1]}</p></article>)}</div>
       </section>
 
+
+      <section className="sermons section" id="sermons">
+        <div className="sermons-copy">
+          <div className="section-tag">06 / SERMONS & BIBLE TEACHING</div>
+          <h2>Hear the Word.<br /><em>Grow in the truth.</em></h2>
+          <p>Continue learning with biblical preaching and teaching from Central Baptist Church, Oyarifa. Visit our YouTube channel for available messages, services, and church updates.</p>
+          <a className="button gold" href="https://youtube.com/@centralbaptistchurchoyarifa" target="_blank" rel="noreferrer">Watch on YouTube <Arrow /></a>
+        </div>
+        <div className="sermons-note">
+          <span className="sermons-mark">“</span>
+          <p>Faith comes from hearing, and hearing through the word of Christ.</p>
+          <small>ROMANS 10:17</small>
+          <a href="https://youtube.com/@centralbaptistchurchoyarifa" target="_blank" rel="noreferrer">Explore our video channel <Arrow /></a>
+        </div>
+      </section>
+
       <section className="beliefs section" id="beliefs">
-        <div className="beliefs-top"><div><div className="section-tag">06 / OUR CONVICTIONS</div><h2>Built on the<br /><em>truth of Scripture.</em></h2></div><p>These core values guide our worship, relationships, witness, and service. We believe the Bible is God’s Word and the final authority for faith and life.</p></div>
+        <div className="beliefs-top"><div><div className="section-tag">07 / OUR CONVICTIONS</div><h2>Built on the<br /><em>truth of Scripture.</em></h2></div><p>These core values guide our worship, relationships, witness, and service. We believe the Bible is God’s Word and the final authority for faith and life.</p></div>
         <div className="values-grid">{values.map((item, i) => <article key={item[0]}><span>0{i + 1}</span><h3>{item[0]}</h3><small>{item[1]}</small><p>{item[2]}</p></article>)}</div>
         <div className="confession"><div><small>OUR DOCTRINAL SUMMARY</small><h3>The 1689 Second London Baptist Confession</h3><p>A historic summary of our doctrinal convictions, always subject to the supreme authority of Holy Scripture.</p></div><a className="button outline" href="https://founders.org/library/the-1689-confession/" target="_blank" rel="noreferrer">Read the confession <Arrow /></a></div>
       </section>
 
       <section className="contact section" id="contact">
-        <div className="contact-copy"><div className="section-tag">07 / PLAN YOUR VISIT</div><h2>Come worship<br /><em>with us.</em></h2><p>We would be delighted to welcome you to Central Baptist Church, Oyarifa-Accra.</p>
+        <div className="contact-copy"><div className="section-tag">08 / PLAN YOUR VISIT</div><h2>Come worship<br /><em>with us.</em></h2><p>We would be delighted to welcome you to Central Baptist Church, Oyarifa-Accra.</p>
           <div className="contact-block"><small>OUR LOCATION</small><p>Oyarifa Filling, near Kuottam Estate<br />Naval Orange Street, Oyarifa<br />GPS: GM-146-3300<br />Accra, Ghana</p></div>
           <div className="contact-block"><small>GET IN TOUCH</small><p><a href="tel:+233547115656">+233 547 115 656</a><br /><a href="tel:+233249224151">+233 249 224 151</a><br /><a href="mailto:centralbaptistoyarifa@gmail.com">centralbaptistoyarifa@gmail.com</a></p></div>
           <a className="button navy" href="https://www.google.com/maps/search/?api=1&query=GM-146-3300%20Oyarifa%20Accra" target="_blank" rel="noreferrer">Get directions <Arrow /></a>
